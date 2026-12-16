@@ -2,7 +2,7 @@ import axios from 'axios'
 import * as cheerio from 'cheerio'
 import { MalInfo, enrichAnimeDetailWithMal } from '../services/malService'
 
-export const BASE_URL = process.env.OTAKUDESU_BASE_URL || 'https://otakudesu.blog'
+export const BASE_URL = process.env.OTAKUDESU_BASE_URL || 'https://otakudesu.show'
 
 /**
  * AJAX action hashes used by Otakudesu for mirror resolution
@@ -1251,9 +1251,9 @@ export async function scrapeLengkap(slug: string): Promise<ScrapedLengkap | null
         }[] = []
         let batch:
             | {
-                  title: string
-                  downloadUrls: { resolution: string; links: { provider: string; url: string }[] }[]
-              }
+                title: string
+                downloadUrls: { resolution: string; links: { provider: string; url: string }[] }[]
+            }
             | undefined
 
         // Iterate over all h4 headers inside .download containers
