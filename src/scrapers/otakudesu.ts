@@ -2,7 +2,7 @@ import axios from 'axios'
 import * as cheerio from 'cheerio'
 import { MalInfo, enrichAnimeDetailWithMal } from '../services/malService'
 
-export const BASE_URL = process.env.OTAKUDESU_BASE_URL || 'https://otakudesu.show'
+export const BASE_URL = process.env.OTAKUDESU_BASE_URL || 'https://otakudesu.host'
 
 /**
  * AJAX action hashes used by Otakudesu for mirror resolution
